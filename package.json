@@ -1,0 +1,19 @@
+{
+  "name": "mario-qwen36-pi",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.87.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0",
+    "@rollup/plugin-replace": "^6.0.1",
+    "typescript": "^5.7.0"
+  }
+}
