@@ -1,0 +1,8 @@
+{
+  "title": "Mushroom Kingdom Side-Scroller — Qwen 3.6 (Opencode Go)",
+  "url": "https://mario-qwen-36-pi.netlify.app/",
+  "harness": "Pi",
+  "model": "Qwen 3.6 (Opencode Go)",
+  "thumbnail": "thumbnails/mario-qwen36-pi.png",
+  "notes": "Janus Orchestrator"
+}
